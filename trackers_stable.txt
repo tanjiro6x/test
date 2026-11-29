@@ -1,5 +1,6 @@
 udp://open.stealth.si:80/announce
 udp://tracker.torrent.eu.org:451/announce
+udp://open.demonii.com:1337/announce
 udp://tracker.qu.ax:6969/announce
 udp://evan.im:6969/announce
 udp://martin-gebhardt.eu:25/announce
@@ -35,11 +36,10 @@ udp://announce.augrains.com:6969/announce
 udp://retracker.hotplug.ru:2710/announce
 https://tracker.nekomi.cn:443/announce
 https://004430.xyz:443/announce
+udp://tracker.willy.pro:6969/announce
 udp://tracker.okade.pro:1337/announce
 http://tracker.ipv6tracker.ru:80/announce
-udp://open.demonii.com:1337/announce
 http://tracker.dhitechnical.com:6969/announce
-udp://tracker.willy.pro:6969/announce
 udp://kolankoalastree.newtrackon.co.nz:1337/announce
 https://tracker.qingwapt.org:443/announce
 udp://tracker.nyaa.net:6969/announce
