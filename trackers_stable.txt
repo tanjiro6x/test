@@ -24,6 +24,7 @@ udp://discover.curiousfacts.blog:6969/announce
 udp://tracker.evergarden.uk:1914/announce
 udp://stairs.lat:6969/announce
 udp://t1.itrus.su:1212/announce
+udp://su-data.com:6969/announce
 http://tracker.mywaifu.best:6969/announce
 http://tracker.23794.top:6969/announce
 https://t.213891.xyz:443/announce
