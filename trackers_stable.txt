@@ -7,7 +7,6 @@ udp://tracker.qu.ax:6969/announce
 udp://evan.im:6969/announce
 udp://t.overflow.biz:6969/announce
 udp://martin-gebhardt.eu:25/announce
-udp://seedpeer.net:6969/announce
 udp://torrent.tracker.durukanbal.com:6969/announce
 http://wegkxfcivgx.ydns.eu:80/announce
 http://tracker.23794.top:6969/announce
@@ -40,11 +39,12 @@ udp://stairs.lat:6969/announce
 udp://t2.itrus.su:1212/announce
 udp://t1.itrus.su:1212/announce
 http://tracker.mywaifu.best:6969/announce
+udp://seedpeer.net:6969/announce
+http://tracker.dhitechnical.com:6969/announce
 https://004430.xyz:443/announce
 udp://tracker.cn.nyaa.net:6969/announce
 http://tracker.ipv6tracker.ru:80/announce
 udp://open.demonii.com:1337/announce
-http://tracker.dhitechnical.com:6969/announce
 udp://tracker.okade.pro:1337/announce
 https://tracker.yume-hatsuyuki.moe:443/announce
 udp://su-data.com:6969/announce
