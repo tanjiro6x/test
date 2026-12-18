@@ -10,6 +10,7 @@ udp://torrent.tracker.durukanbal.com:6969/announce
 http://wegkxfcivgx.ydns.eu:80/announce
 http://tracker.23794.top:6969/announce
 http://tracker.renfei.net:8080/announce
+http://tracker.dhitechnical.com:6969/announce
 https://t.213891.xyz:443/announce
 udp://ns575949.ip-51-222-82.net:6969/announce
 udp://tracker.corpscorp.online:80/announce
@@ -39,17 +40,16 @@ udp://t2.itrus.su:1212/announce
 udp://t1.itrus.su:1212/announce
 http://tracker.mywaifu.best:6969/announce
 udp://seedpeer.net:6969/announce
-http://tracker.dhitechnical.com:6969/announce
 https://004430.xyz:443/announce
 udp://tracker.cn.nyaa.net:6969/announce
 http://tracker.ipv6tracker.ru:80/announce
 udp://open.demonii.com:1337/announce
-udp://t.overflow.biz:6969/announce
 udp://tracker.okade.pro:1337/announce
 https://tracker.yume-hatsuyuki.moe:443/announce
 udp://su-data.com:6969/announce
 https://tracker.qingwapt.org:443/announce
 udp://tracker-udp.gbitt.info:80/announce
+udp://t.overflow.biz:6969/announce
 https://tracker.pmman.tech:443/announce
 http://bt2.archive.org:6969/announce
 udp://kolankoalastree.newtrackon.co.nz:1337/announce
