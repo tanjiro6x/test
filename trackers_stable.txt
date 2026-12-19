@@ -31,7 +31,6 @@ https://tracker.vectahosting.eu:443/announce
 udp://tracker.fastpeer.top:6969/announce
 http://static.nyap2p.com:8080/announce
 udp://tracker.dler.com:6969/announce
-http://bt1.archive.org:6969/announce
 udp://open.ftorrent.com:443/announce
 udp://tracker.ducks.party:1984/announce
 udp://announce.augrains.com:6969/announce
@@ -41,6 +40,7 @@ udp://t1.itrus.su:1212/announce
 http://tracker.mywaifu.best:6969/announce
 udp://seedpeer.net:6969/announce
 https://004430.xyz:443/announce
+http://bt1.archive.org:6969/announce
 udp://tracker.cn.nyaa.net:6969/announce
 udp://tracker.okade.pro:1337/announce
 http://tracker.ipv6tracker.ru:80/announce
