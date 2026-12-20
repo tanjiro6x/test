@@ -54,14 +54,12 @@ udp://tracker-udp.gbitt.info:80/announce
 udp://t.overflow.biz:6969/announce
 https://tracker.pmman.tech:443/announce
 http://bt2.archive.org:6969/announce
+udp://tracker.ixuexi.click:6969/announce
 https://tracker.nekomi.cn:443/announce
 http://echostar.ddnsfree.com:8080/announce
-udp://tracker.ixuexi.click:6969/announce
 https://tracker.augrains.com:443/announce
 udp://tracker.bunk.im:6969/announce
-udp://bittorrent-tracker.e-n-c-r-y-p-t.net:1337/announce
 http://tracker.internetwarriors.net:1337/announce
+udp://bittorrent-tracker.e-n-c-r-y-p-t.net:1337/announce
 http://tracker.beeimg.com:6969/announce
 udp://tr4ck3r.duckdns.org:6969/announce
-udp://opentracker2.lain.moscow:6969/announce
-udp://opentracker.lain.moscow:6969/announce
