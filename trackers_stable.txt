@@ -32,7 +32,6 @@ udp://tracker.dler.com:6969/announce
 udp://tracker.nyaa.vc:6969/announce
 udp://open.ftorrent.com:443/announce
 udp://tracker.ducks.party:1984/announce
-udp://tracker.okade.pro:1337/announce
 udp://announce.augrains.com:6969/announce
 udp://stairs.lat:6969/announce
 udp://t2.itrus.su:1212/announce
@@ -41,10 +40,11 @@ http://tracker.mywaifu.best:6969/announce
 udp://seedpeer.net:6969/announce
 https://004430.xyz:443/announce
 http://bt1.archive.org:6969/announce
+https://tracker.foreverpirates.co:443/announce
 udp://tracker.cn.nyaa.net:6969/announce
+udp://tracker.okade.pro:1337/announce
 http://tracker.ipv6tracker.ru:80/announce
 udp://open.demonii.com:1337/announce
-https://tracker.foreverpirates.co:443/announce
 https://tracker.yume-hatsuyuki.moe:443/announce
 udp://su-data.com:6969/announce
 https://tracker.qingwapt.org:443/announce
@@ -54,12 +54,12 @@ udp://t.overflow.biz:6969/announce
 https://tracker.pmman.tech:443/announce
 udp://tracker.ixuexi.click:6969/announce
 http://bt2.archive.org:6969/announce
-https://tracker.nekomi.cn:443/announce
 http://echostar.ddnsfree.com:8080/announce
-udp://tracker.torrents.observer:80/announce
+https://tracker.nekomi.cn:443/announce
 https://tracker.augrains.com:443/announce
 udp://tracker.bunk.im:6969/announce
 http://tracker.internetwarriors.net:1337/announce
 udp://bittorrent-tracker.e-n-c-r-y-p-t.net:1337/announce
+udp://tracker.torrents.observer:80/announce
 http://tracker.beeimg.com:6969/announce
 udp://tr4ck3r.duckdns.org:6969/announce
