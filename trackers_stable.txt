@@ -49,12 +49,12 @@ http://bt1.archive.org:6969/announce
 http://bt2.archive.org:6969/announce
 http://taciturn-shadow.spb.ru:6969/announce
 https://tracker.qingwapt.org:443/announce
+udp://tracker.tryhackx.org:6969/announce
 udp://tracker.bunk.im:6969/announce
 udp://tracker-udp.gbitt.info:80/announce
 https://tracker.pmman.tech:443/announce
 udp://kolankoalastree.newtrackon.co.nz:1337/announce
 https://tracker.augrains.com:443/announce
-udp://tracker.tryhackx.org:6969/announce
 http://tracker.internetwarriors.net:1337/announce
 udp://bittorrent-tracker.e-n-c-r-y-p-t.net:1337/announce
 http://tracker.beeimg.com:6969/announce
